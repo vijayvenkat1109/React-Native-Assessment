@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { View, Alert, StyleSheet, TouchableOpacity, Text, ScrollView } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
-import { TextInput } from 'react-native-paper';   // 👈 use Paper Input
+import { TextInput } from 'react-native-paper';
 import Header from '../../components/Header';
 
 export default function LoginScreen({ navigation }) {
